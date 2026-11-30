@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Background 1</title>
+    <style>
+        .hero {
+            display: flex;
+            min-height: 100vh;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: rgb(0, 0, 0);
+
+
+            background-image: url(./images/robert-gale-GmNZLEu2SB0-unsplash.jpg);
+            background: linear-gradiant(linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.2)), );
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .heading {
+            position: relative;
+            padding-bottom: 6px;
+        }
+
+        .heading::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 100%;
+            height: 3px;
+            background-color: black;
+            transform: scaleX(1);
+        }
+    </style>
+</head>
+
+<body>
+    <section class="hero">
+        <h1 class="heading">Israr Shaikh</h1>
+        <p>Lorem ipsum dolor sit amet consectetur <br>adipisicing elit. Expedita ea harum repellendus! Perspiciatis,<br>
+            autem
+            minima. Iusto officiis minima eos qui?</p>
+    </section>
+</body>
+
+</html>

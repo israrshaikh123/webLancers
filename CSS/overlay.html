@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Overlay</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .grid {
+            min-height: 100vh;
+            padding: 50px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: repeat(3, 1fr);
+            grid-template-areas:
+                "one   .     two"
+                ".     five  ."
+                "three .     four";
+            justify-items: center;
+            align-items: center;
+        }
+
+        .box-1 {
+            grid-area: one;
+        }
+
+        .box-2 {
+            grid-area: two;
+        }
+
+        .box-3 {
+            grid-area: three;
+        }
+
+        .box-4 {
+            grid-area: four;
+        }
+
+        .box-5 {
+            grid-area: five;
+        }
+
+        .box {
+            width: 300px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .box img {
+            display: block;
+            width: 100%;
+        }
+
+        .overlay {
+            position: absolute;
+            inset: 0;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            background: rgba(27, 26, 27, 0.85);
+            color: #fff;
+            font-family: Georgia, serif;
+            font-size: 28px;
+            font-weight: bold;
+
+            transition: transform 0.4s ease, clip-path 0.5s ease;
+
+        }
+
+
+        .overlay-1 {
+            transform: translateX(-100%);
+        }
+
+        .overlay-2 {
+            transform: translateX(100%);
+        }
+
+        .overlay-3 {
+            transform: translateY(100%);
+        }
+
+        .overlay-4 {
+            transform: translateY(-100%);
+        }
+
+        .overlay-5 {
+            clip-path: circle(0% at 50% 50%);
+        }
+
+        .box:hover .overlay-1,
+        .box:hover .overlay-2,
+        .box:hover .overlay-3,
+        .box:hover .overlay-4 {
+            transform: translate(0, 0);
+        }
+
+        .box:hover .overlay-5 {
+            clip-path: circle(75% at 50% 50%);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="grid">
+
+        <div class="box box-1">
+            <img src="./images/dice.jpg" alt="dice">
+            <div class="overlay overlay-1">Dice</div>
+        </div>
+        <div class="box box-2">
+            <img src="./images/dice.jpg" alt="dice">
+            <div class="overlay overlay-2">Dice</div>
+        </div>
+        <div class="box box-3">
+            <img src="./images/dice.jpg" alt="dice">
+            <div class="overlay overlay-3">Dice</div>
+        </div>
+        <div class="box box-4">
+            <img src="./images/dice.jpg" alt="dice">
+            <div class="overlay overlay-4">Dice</div>
+        </div>
+        <div class="box box-5">
+            <img src="./images/dice.jpg" alt="dice">
+            <div class="overlay overlay-5">Dice</div>
+        </div>
+
+    </div>
+</body>
+
+</html>

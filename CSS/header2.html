@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Header 2</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .header {
+            position: relative;
+            overflow: hidden;
+            height: 90px;
+            background: #1b3f4d;
+            display: flex;
+            align-items: center;
+            padding: 0 20%;
+            gap: 150px;
+        }
+
+        .header::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -50px;
+            width: calc(15% + 270px);
+            height: 100%;
+            background: #0b2a30;
+            transform: skewX(30deg);
+            transform-origin: left;
+            z-index: 1;
+        }
+
+        .header::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -50px;
+            width: calc(15% + 300px);
+            height: 100%;
+            background: #12353f;
+            transform: skewX(30deg);
+            transform-origin: left;
+            z-index: 0;
+        }
+
+        .logo,
+        nav {
+            position: relative;
+            z-index: 2;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 32px;
+            font-weight: bold;
+            color: #4a9aa3;
+            text-decoration: none;
+        }
+
+        .logo-icon {
+            width: 18px;
+            height: 6px;
+            background: #4a9aa3;
+            margin: 10px 0;
+            box-shadow: 0 -10px 0 #4a9aa3, 0 10px #4a9aa3;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .nav-links a {
+            position: relative;
+            z-index: 1;
+            display: block;
+            padding: 20px 40px;
+            font-size: 14px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            color: #5d8590;
+            text-decoration: none;
+        }
+
+        .nav-links a.active {
+            color: #fff;
+        }
+
+        .nav-links a.active::before {
+            content: "";
+            position: absolute;
+            top: 15px;
+            left: 5px;
+            /* inset: 0; */
+            height: 70px;
+            width: 130px;
+            background: #256173;
+            transform: skewX(40deg);
+            z-index: -1;
+        }
+
+        .nav-links a.active::after {
+            content: "";
+            position: absolute;
+            top: 5px;
+            left: 5px;
+            height: 90px;
+            width: 130px;
+            background-color: #0b2a30;
+            transform: skewX(40deg);
+            z-index: -2;
+        }
+
+        .hero {
+            height: calc(100vh - 90px);
+            background: url("./images/Screenshot\ 2026-11-18\ 124527.png") center / cover no-repeat;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <a href="#" class="logo">
+            <span class="logo-icon">
+            </span>
+            MULTI PRO
+        </a>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#" class="active">HOME</a></li>
+                <li><a href="#">ABOUT</a></li>
+                <li><a href="#">PROFILE</a></li>
+                <li><a href="#">CONTACT</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="hero">
+
+    </section>
+</body>
+
+</html>

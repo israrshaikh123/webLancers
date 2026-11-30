@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position 1</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .gallery {
+            max-width: 900px;
+            margin: 60px auto;
+            padding: 0 20px;
+
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .box {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .box img {
+            display: block;
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .overlay {
+            position: absolute;
+            inset: 0;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 15px;
+            text-align: center;
+
+            background: rgba(0, 0, 0, 0.7);
+            color: #fff;
+
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+
+        .overlay h3 {
+            margin: 0 0 8px;
+            font-size: 22px;
+        }
+
+        .overlay p {
+            margin: 0;
+            font-size: 13px;
+        }
+
+        .box:hover .overlay {
+            opacity: 1;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="gallery">
+        <div class="box">
+            <img src="./images/island.jpg" alt="Ocean">
+            <div class="overlay">
+                <h3>Ocean</h3>
+                <p>Enjoy the blue color of ocean.</p>
+            </div>
+        </div>
+
+        <div class="box">
+            <img src="./images/mountain.jpg" alt="Mountain">
+            <div class="overlay">
+                <h3>Mountain</h3>
+                <p>Climb the mountain of your success.</p>
+            </div>
+        </div>
+
+        <div class="box">
+            <img src="./images/scenario.jpg" alt="Sunset">
+            <div class="overlay">
+                <h3>Sunset</h3>
+                <p>Every sunset brings a new hope.</p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

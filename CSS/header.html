@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Header 1</title>
+</head>
+<style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        font-family: "Roboto", Arial, sans-serif;
+    }
+
+    .hero {
+        position: relative;
+        min-height: 100vh;
+        background: url("./images/liberty-banner.jpg") center / cover no-repeat;
+    }
+
+    .header {
+        position: absolute;
+        top: 30px;
+        left: 0;
+        right: 0;
+        margin: 0 auto;
+        width: min(1300px);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 14px 40px;
+        background: #fff;
+        border-radius: 999px;
+    }
+
+    .logo img {
+        height: 60px;
+        width: auto;
+        display: block;
+    }
+
+    .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 10px 14px;
+        font-size: 14px;
+        font-weight: 500;
+        letter-spacing: 1px;
+        color: #2a2a2a;
+        text-decoration: none;
+        border-radius: 999px;
+        transition: background 0.3s, color 0.3s;
+    }
+
+    .nav-links a:hover {
+        color: #7453fc;
+    }
+
+    .nav-links a.active {
+        background: #7453fc;
+        color: #fff;
+    }
+</style>
+
+<body>
+    <section class="hero">
+        <header class="header">
+            <a href="#" class="logo">
+                <img src="./images/liberty-logo.png" alt="Liberty NFT Market">
+            </a>
+
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#">Explore</a></li>
+                    <li><a href="#">Item Details</a></li>
+                    <li><a href="#">Author</a></li>
+                    <li><a href="#">Create Yours</a></li>
+                </ul>
+            </nav>
+        </header>
+    </section>
+</body>
+
+</html>

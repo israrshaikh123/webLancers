@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout 3</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: bold;
+            color: white;
+        }
+
+        .page {
+            min-height: 100vh;
+            padding: 25px;
+            display: grid;
+            grid-template-columns: 3fr 1fr;
+            grid-template-rows: auto 1fr auto;
+            grid-template-areas:
+                "header header"
+                "main   sidebar"
+                "footer footer";
+            gap: 25px;
+        }
+
+        .header {
+            grid-area: header;
+            background-color: #1E90FF;
+        }
+
+        .main {
+            grid-area: main;
+            background-color: #3CB371;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+            padding: 40px;
+            align-content: start;
+        }
+
+        .main-title {
+            grid-column: 1 / -1;
+            margin: 0;
+        }
+
+        .item {
+            min-height: 120px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #31895a;
+        }
+
+        .sidebar {
+            grid-area: sidebar;
+            background-color: #FF5733;
+        }
+
+        .footer {
+            grid-area: footer;
+            background-color: #4169E1;
+        }
+
+        .header,
+        .main,
+        .sidebar,
+        .footer,
+        .item {
+            border-radius: 12px;
+            box-shadow: 0 4px 0 rgba(0, 0, 0, 0.25);
+        }
+
+        .header,
+        .footer {
+            display: flex;
+            align-items: center;
+            padding: 0 40px;
+            min-height: 120px;
+        }
+
+        .sidebar {
+            padding: 40px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="page">
+        <header class="header">
+            Header
+        </header>
+
+        <main class="main">
+            <h2 class="main-title">main</h2>
+            <div class="item">item</div>
+            <div class="item">item</div>
+            <div class="item">item</div>
+            <div class="item">item</div>
+            <div class="item">item</div>
+            <div class="item">item</div>
+            <div class="item">item</div>
+            <div class="item">item</div>
+            <div class="item">item</div>
+            <div class="item">item</div>
+            <div class="item">item</div>
+        </main>
+
+        <aside class="sidebar">sidebar</aside>
+
+        <footer class="footer">footer</footer>
+    </div>
+</body>
+
+</html>

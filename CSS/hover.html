@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hover</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background: #ccc;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            padding: 40px;
+        }
+
+        .btn {
+            width: 230px;
+            height: 74px;
+            font-family: "Times New Roman", serif;
+            font-size: 16px;
+            font-weight: bold;
+            text-transform: uppercase;
+            cursor: pointer;
+            border: 3px solid #0e83d0;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        /* 1. outline -> filled (square) */
+        .btn-1 {
+            background: transparent;
+            color: #0e83d0;
+        }
+
+        .btn-1:hover {
+            background: #0e83d0;
+            color: #fff;
+        }
+
+        /* 2. filled -> outline (square) */
+        .btn-2 {
+            background: #0e83d0;
+            color: #fff;
+        }
+
+        .btn-2:hover {
+            background: transparent;
+            color: #0e83d0;
+        }
+
+        /* 3. outline pill -> filled pill */
+        .btn-3 {
+            border-radius: 999px;
+            background: transparent;
+            color: #0e83d0;
+        }
+
+        .btn-3:hover {
+            background: #0e83d0;
+            color: #fff;
+        }
+
+        /* 4. filled pill -> outline pill */
+        .btn-4 {
+            border-radius: 999px;
+            background: #0e83d0;
+            color: #fff;
+        }
+
+        .btn-4:hover {
+            background: transparent;
+            color: #0e83d0;
+        }
+
+        /* 5. filled pill + shadow -> outline pill + shadow */
+        .btn-5 {
+            border-radius: 999px;
+            background: #0e83d0;
+            color: #fff;
+            box-shadow: 0 6px 8px rgba(0, 0, 0, 0.35);
+        }
+
+        .btn-5:hover {
+            background: transparent;
+            color: #0e83d0;
+        }
+
+        /* 6. gradient pill, hover par gradient ghoomta hai */
+        .btn-6 {
+            border: none;
+            border-radius: 999px;
+            color: #fff;
+            background: linear-gradient(to top right, #012a52, #0a9b86, #8be52d);
+            background-size: 200% 200%;
+            background-position: 0% 100%;
+            transition: background-position 0.5s;
+        }
+
+        .btn-6:hover {
+            background-position: 100% 0%;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <button class="btn btn-1">Click Here</button>
+        <button class="btn btn-2">Click Here</button>
+        <button class="btn btn-3">Click Here</button>
+        <button class="btn btn-4">Click Here</button>
+        <button class="btn btn-5">Click Here</button>
+        <button class="btn btn-6">Click Here</button>
+    </div>
+</body>
+
+</html>

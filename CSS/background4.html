@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Background 4</title>
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .frame-wrap {
+            position: relative;
+            width: 620px;
+        }
+
+        .frame {
+            display: block;
+            width: 100%;
+            height: auto;
+            mix-blend-mode: multiply;
+            position: relative;
+        }
+
+        .photo {
+            position: absolute;
+            inset: 125px 100px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="frame-wrap">
+        <img src="./images/oscar.png" alt="oscar" class="photo">
+        <img src="./images/frame.jpg" alt="frame" class="frame">
+    </div>
+</body>
+
+</html>

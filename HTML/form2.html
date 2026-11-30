@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form 2</title>
+</head>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f4f4f4;
+    }
+
+    h1 {
+        text-align: center;
+    }
+
+    form {
+        width: 100%;
+        max-width: 400px;
+        margin: 0 auto;
+        padding: 20px;
+        background: #fff;
+        border-radius: 8px;
+        box-sizing: border-box;
+    }
+
+    .field {
+        margin-bottom: 15px;
+    }
+
+    label {
+        display: block;
+        margin-bottom: 5px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    select,
+    textarea {
+        width: 100%;
+        padding: 8px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        box-sizing: border-box;
+    }
+
+    .radio-group label,
+    .terms label {
+        display: inline;
+    }
+
+    button {
+        width: 100%;
+        padding: 10px;
+        background: #0066cc;
+        color: #fff;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+</style>
+
+<body>
+    <h1>Sign Up</h1>
+    <form action="">
+        <label for="FullName">Full Name</label>
+        <input type="text" name="FullName" placeholder="Enter your full name here">
+        <label for="email">Email</label>
+        <input type="email" name="email" placeholder="Enter your email here">
+
+        <label for="password">Password</label>
+        <input type="password" name="password" placeholder="Enter your password">
+
+        <label for="confirmPassword">Confirm Password</label>
+        <input type="password" name="confirmPassword" placeholder="confirm your password">
+
+        <label for="gender" id="gender">Gender</label>
+        <input type="radio" name="gender" id="male" value="male">
+        <label for="male">Male</label>
+        <input type="radio" name="gender" value="female" id="female">
+        <label for="female">Female</label>
+
+        <label for="security">Security Question : </label>
+        <select name="security" id="security">
+            <option value="what was your first pet name">what was your first pet name</option>
+            <option value="what is your bestfriends name">what is your bestfriends name</option>
+            <option value="your maths teacher name">your maths teacher name</option>
+        </select>
+        <textarea name="answer" id="answer" rows="2" cols="25"
+            placeholder="write your answer here for security question"></textarea>
+        <input type="checkbox" name="term" id="term"><label for="term">i accept the terms and conditions</label>
+        <button type="submit">Register</button>
+    </form>
+
+</body>
+
+</html>

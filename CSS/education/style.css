@@ -1,0 +1,277 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 8%;
+
+  background: transparent;
+  transition:
+    background 0.3s,
+    padding 0.3s;
+}
+
+.logo img {
+  height: 45px;
+  display: block;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  text-transform: uppercase;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #f0961e;
+}
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 0 8%;
+  color: #fff;
+  background: url("./images/slider22.jpg") center / cover no-repeat;
+}
+
+.hero-content {
+  max-width: 500px;
+}
+
+.hero h1 {
+  margin: 0 0 16px;
+  font-size: 48px;
+}
+
+.hero p {
+  margin: 0 0 28px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 32px;
+  background: #f0961e;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+.header.scrolled {
+  background: rgba(40, 40, 40, 0.95);
+  padding: 12px 8%;
+}
+/* Learn section */
+.learn {
+  padding: 80px 8% 0;
+  text-align: center;
+}
+
+.learn h2 {
+  margin: 0 0 16px;
+  font-size: 32px;
+  color: #333;
+}
+
+.learn-text {
+  max-width: 800px;
+  margin: 0 auto 30px;
+  line-height: 1.8;
+  color: #777;
+}
+
+.learn img {
+  display: block;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.tutorial {
+  padding: 80px 8%;
+  color: #fff;
+  text-align: center;
+  background:
+    linear-gradient(rgba(240, 150, 30, 0.9), rgba(240, 150, 30, 0.9)),
+    url("./images/milestone-bg.jpg") center / cover fixed;
+}
+
+.tutorial-top h2 {
+  margin: 0 0 10px;
+  font-size: 34px;
+}
+
+.tutorial-top p {
+  margin: 0 0 50px;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px;
+}
+
+.feature i {
+  font-size: 40px;
+  margin-bottom: 16px;
+}
+
+.feature h4 {
+  margin: 0 0 10px;
+  font-size: 18px;
+}
+
+.feature p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.7;
+}
+.courses {
+  padding: 80px 8%;
+  text-align: center;
+  background: #f7f7f7;
+}
+
+.courses h2 {
+  margin: 0 0 10px;
+  font-size: 32px;
+  color: #333;
+}
+
+.courses-sub {
+  margin: 0 0 50px;
+  color: #777;
+}
+
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.course {
+  background: #fff;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.course-img {
+  position: relative;
+  overflow: hidden;
+}
+
+.course-img img {
+  display: block;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.course-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: rgba(240, 150, 30, 0.85);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.course-overlay i {
+  font-size: 40px;
+  color: #fff;
+  opacity: 0;
+  transform: translateY(-40px);
+  transition:
+    transform 0.4s ease,
+    opacity 0.4s ease;
+}
+
+.course:hover .course-overlay {
+  opacity: 1;
+}
+
+.course:hover .course-overlay i {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.course-body {
+  padding: 20px;
+}
+
+.course-body h4 {
+  margin: 0 0 6px;
+  color: #333;
+}
+
+.course-body p {
+  margin: 0;
+  color: #999;
+  font-size: 14px;
+}
+.cta {
+  padding: 100px 8%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  color: #fff;
+  background:
+    linear-gradient(rgba(20, 20, 20, 0.85), rgba(20, 20, 20, 0.85)),
+    url("./images/milestone-bg.jpg") center / cover;
+}
+
+.cta-small {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.cta h2 {
+  margin: 0 0 24px;
+  font-size: 44px;
+  letter-spacing: 2px;
+}
+
+.play {
+  width: 70px;
+  height: 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background: #f0961e;
+  color: #fff;
+  font-size: 22px;
+  text-decoration: none;
+  transition: transform 0.3s;
+}
+
+.play:hover {
+  transform: scale(1.1);
+}

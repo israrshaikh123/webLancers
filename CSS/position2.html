@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position 2</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #12296b;
+        }
+
+        .header {
+            width: 1300px;
+            margin: 0 auto;
+            padding: 12px 30px;
+            background: #fff;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            position: sticky;
+            top: 20px;
+            z-index: 100;
+            margin: 20px auto -100px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 24px;
+            font-weight: bold;
+            color: #12296b;
+            text-decoration: none;
+        }
+
+        .logo img {
+            height: 44px;
+            width: auto;
+            display: block;
+            border-radius: 12px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 40px;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .nav-links a {
+            font-size: 15px;
+            font-weight: bold;
+            color: #12296b;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #3ecf9e;
+        }
+
+        .btn {
+            padding: 14px 34px;
+            background: #3ecf9e;
+            color: #fff;
+            font-size: 15px;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .hero {
+            min-height: 100vh;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            background: #e3faf3;
+        }
+
+        .hero-text {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 0 60px 0 18%;
+        }
+
+        .hero-text h1 {
+            margin: 0 0 20px;
+            font-size: 48px;
+            font-weight: 500;
+            line-height: 1.1;
+        }
+
+        .hero-text p {
+            margin: 0 0 30px;
+            line-height: 1.7;
+            color: #6b7a99;
+        }
+
+        .btn-outline {
+            padding: 16px 30px;
+            color: #12296b;
+            text-decoration: none;
+            border: 1px solid #12296b;
+        }
+
+        .hero-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .more {
+            min-height: 150vh;
+            padding: 60px 18%;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="#" class="logo">
+            <img src="./images/tooth.png" alt="Dental logo">
+            <span>Dental</span>
+        </a>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Treatment</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+
+        <a href="#" class="btn">Make Appointment</a>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>A brighter dental care experienced</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Non mauris nulla tincidunt fermentum.</p>
+            <a href="#" class="btn-outline">Make an Appointment</a>
+        </div>
+        <img class="hero-img" src="./images/dentist.jpg" alt="Dentist">
+    </section>
+
+    <section class="more">
+        <h2>More content</h2>
+        <p>For Test Only</p>
+    </section>
+</body>
+
+</html>
